@@ -1,0 +1,83 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smart-caption-generator"
+version = "1.0.0"
+description = "Generate SEO-optimized descriptions, captions, and hashtags for video content"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "Smart Caption Generator Team"}
+]
+keywords = [
+    "caption",
+    "hashtag",
+    "seo",
+    "youtube",
+    "tiktok",
+    "video",
+    "transcription",
+    "ai"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Content Creators",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Video",
+    "Topic :: Text Processing",
+]
+
+dependencies = [
+    "anthropic>=0.18.0",
+    "google-api-python-client>=2.100.0",
+    "google-auth-oauthlib>=1.1.0",
+    "requests>=2.31.0",
+    "beautifulsoup4>=4.12.2",
+    "httpx>=0.25.0",
+    "langdetect>=1.0.9",
+    "deep-translator>=1.11.4",
+    "python-dotenv>=1.0.0",
+    "pydantic>=2.5.0",
+    "rich>=13.7.0",
+    "click>=8.1.7",
+]
+
+[project.optional-dependencies]
+transcription = [
+    "openai-whisper>=20231117",
+    "yt-dlp>=2023.11.16",
+    "pydub>=0.25.1",
+]
+dev = [
+    "pytest>=7.4.3",
+    "pytest-asyncio>=0.21.1",
+    "black>=23.0.0",
+    "ruff>=0.1.0",
+]
+
+[project.scripts]
+caption-gen = "src.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/smart-caption-generator"
+Repository = "https://github.com/smart-caption-generator"
+
+[tool.setuptools.packages.find]
+where = ["."]
+
+[tool.black]
+line-length = 100
+target-version = ['py39', 'py310', 'py311']
+
+[tool.ruff]
+line-length = 100
+select = ["E", "F", "W", "I", "N"]

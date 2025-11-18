@@ -1,0 +1,31 @@
+# Core dependencies
+anthropic>=0.18.0
+google-api-python-client>=2.100.0
+google-auth-oauthlib>=1.1.0
+google-auth-httplib2>=0.1.1
+
+# Audio/Video processing
+openai-whisper>=20231117
+yt-dlp>=2023.11.16
+pydub>=0.25.1
+ffmpeg-python>=0.2.0
+
+# Web scraping for TikTok trends
+requests>=2.31.0
+beautifulsoup4>=4.12.2
+httpx>=0.25.0
+
+# Language processing
+langdetect>=1.0.9
+deep-translator>=1.11.4
+nltk>=3.8.1
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+rich>=13.7.0
+click>=8.1.7
+
+# Testing
+pytest>=7.4.3
+pytest-asyncio>=0.21.1
